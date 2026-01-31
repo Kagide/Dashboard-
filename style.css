@@ -1,0 +1,216 @@
+
+    *{
+        padding: 0;
+        margin: 0;
+        box-sizing: border-box;
+    }
+    .container{
+        display: grid;
+        grid-template: 0.2fr 2fr/ 0.2fr 1fr;
+        grid-template-areas: 
+        "sidebar header"
+        "sidebar main";
+      
+        background-color: whitesmoke;
+
+    }
+    header{
+        display: grid;
+        grid-area: header;
+        background-color: white;
+        grid-template: repeat(2,auto) / auto;
+        grid-template-areas: 
+        "notification"
+        "notification-links";
+        gap: 1rem;
+       padding: 1rem;
+       color: black;
+    }
+.notification ul {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+.notification ul li:nth-child(2) {
+  margin-left: auto;
+}
+
+.notification-links ul{
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+     gap: 1rem;
+    list-style: none;
+    
+}
+.notification-links ul li:first-child {
+  margin-right: auto;
+  
+}
+
+
+ .notification-links li a {
+    
+    background-color:  rgb(60, 140, 232);
+    border-radius: 5px;
+    padding: 0.3rem;
+    color: white;
+}
+li{
+list-style: none;
+}
+
+  
+
+
+
+    aside{
+        display: grid;
+        grid-area: sidebar;
+        background-color: rgb(60, 140, 232);
+        color: white;
+
+        
+        
+
+    }
+   main{
+  display: grid;
+  grid-area: main;
+  grid-template:  auto  1fr / 1fr 0.4fr;
+  grid-template-areas:
+    "ptitle-projects ptitle-announcements"
+    "projects announcements";
+  padding: 2rem;
+  gap: 1rem;
+}
+    .projects{
+       display: grid;
+       grid-area: projects;
+       grid-template-columns: repeat(2,1fr);
+       gap: 2rem;
+       height: fit-content
+
+        
+
+    }
+    .box{
+        background-color: white;
+        border-radius: 0.3rem;
+        padding: 0.5rem;
+        border-left:5px solid lab(85.19% 1.63 85.91);
+        height: fit-content
+
+    }
+    
+.ptitle-projects {
+  grid-area: ptitle-projects;
+  font-weight: bold;
+}
+
+.ptitle-announcements {
+  grid-area: ptitle-announcements;
+  font-weight: bold;
+}
+
+
+.announcements {
+  grid-area: announcements;
+  display: grid;
+  
+  
+
+}
+
+.announce{
+    background-color: white;
+    padding: 1rem;
+    text-align: center;
+}
+.treding {
+text-align: start;
+
+}
+.announce hr {
+  border: none;
+  height: 1px;
+  background-color: #e5e7eb;
+  width: 90%;          
+  margin: 1rem auto;   
+
+}
+.head{
+margin-top: 40px;
+font-weight: bold;
+
+}
+.dashboard{
+    display: grid;
+    grid-template:repeat(3,auto)/ auto;
+    grid-template-areas: 
+    "dash"
+    "details"
+    "settings";
+}
+
+ li a{
+    list-style: none;
+    text-decoration: none;
+    padding: 0.2rem;
+    color: white;
+ }
+ .details{
+    grid-area: details;
+ }
+#dash{
+    grid-area: dash;
+}
+.settings{
+    grid-area: settings;
+    
+}
+
+.mdi {
+    margin-right: 12px;
+    vertical-align: middle;
+    font-size: 1.2rem;
+}
+
+
+aside #dash .mdi {
+    font-size: 2rem; }
+
+
+.card-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 1.2rem;
+    margin-top: 1rem;
+}
+
+.card-actions span {
+    font-family: "Material Design Icons";
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+.card-actions span:hover {
+    color: rgb(60, 140, 232); 
+}
+
+.icon-star::before {
+     content: "\F04CE"; 
+    }
+.icon-eye::before  { 
+    content: "\F0402";
+ }
+.icon-fork::before {
+     content: "\F027C"; 
+    }
+    #search{
+        background-color: #e5e7eb;
+        border-radius: 10px;
+        
+    }
+    
+
